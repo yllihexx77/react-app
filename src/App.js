@@ -25,6 +25,7 @@ function MainApp({
   setShowRegister,
   cars,
   setCars,
+  setCart, 
   onUpdateCar
 }) {
   const [categories, setCategories] = useState([]);
